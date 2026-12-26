@@ -1,0 +1,14 @@
+cc_library_shared {
+    name: "keystore.default",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: ["keystore_default.cpp"],
+    shared_libs: [
+        "libcrypto",
+        "libhardware",
+        "libkeymaster_messages",
+        "libkeymaster_portable",
+        "libsoftkeymasterdevice",
+    ],
+    header_libs: ["libhardware_headers"],
+}
